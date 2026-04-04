@@ -1,4 +1,4 @@
-<h1 align="center">Pablo Stefan 👋</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:7C3AED&height=180&section=header&text=Pablo%20Stefan&fontColor=ffffff&fontSize=48&fontAlignY=38&animation=fadeIn" alt="header" />
 
 <p align="center">
   <strong>Software Architect @ XP Inc. | Flutter • Design Systems • Mobile Architecture</strong>
@@ -35,7 +35,7 @@
 
 ## 🛠️ Tech Stack
 
-<p align="left">
+<p align="center">
   <a href="https://flutter.dev/" target="_blank"><img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /></a>
   <a href="https://dart.dev/" target="_blank"><img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" /></a>
   <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
@@ -43,7 +43,6 @@
   <a href="https://graphql.org/" target="_blank"><img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" /></a>
   <a href="https://restfulapi.net/" target="_blank"><img src="https://img.shields.io/badge/REST%20API-0F172A?style=for-the-badge" alt="REST API" /></a>
   <a href="https://docs.github.com/en/actions" target="_blank"><img src="https://img.shields.io/badge/CI%2FCD-0A66C2?style=for-the-badge" alt="CI/CD" /></a>
-  <a href="https://github.com/annickpairaudeau/clean-architecture" target="_blank"><img src="https://img.shields.io/badge/Clean%20Architecture-F97316?style=for-the-badge" alt="Clean Architecture" /></a>
   <a href="https://designsystemsrepo.com/" target="_blank"><img src="https://img.shields.io/badge/Design%20Systems-7C3AED?style=for-the-badge" alt="Design Systems" /></a>
 </p>
 
@@ -67,3 +66,5 @@ If you want to talk about **Flutter**, **mobile architecture**, **design systems
   <a href="mailto:pablo.stefan.dev@gmail.com">Email</a> •
   <a href="https://medium.com/@pablo.stefan">Medium</a>
 </p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:02569B&height=120&section=footer" />
