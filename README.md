@@ -36,40 +36,16 @@
 ## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" />
-  <img src="https://img.shields.io/badge/REST%20API-111827?style=for-the-badge" alt="REST API" />
-  <img src="https://img.shields.io/badge/CI%2FCD-0A66C2?style=for-the-badge" alt="CI/CD" />
-  <img src="https://img.shields.io/badge/Clean%20Architecture-1f2937?style=for-the-badge" alt="Clean Architecture" />
-  <img src="https://img.shields.io/badge/Design%20Systems-7C3AED?style=for-the-badge" alt="Design Systems" />
+  <a href="https://flutter.dev/" target="_blank"><img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /></a>
+  <a href="https://dart.dev/" target="_blank"><img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" /></a>
+  <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
+  <a href="https://firebase.google.com/" target="_blank"><img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" /></a>
+  <a href="https://graphql.org/" target="_blank"><img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" /></a>
+  <a href="https://restfulapi.net/" target="_blank"><img src="https://img.shields.io/badge/REST%20API-0F172A?style=for-the-badge" alt="REST API" /></a>
+  <a href="https://docs.github.com/en/actions" target="_blank"><img src="https://img.shields.io/badge/CI%2FCD-0A66C2?style=for-the-badge" alt="CI/CD" /></a>
+  <a href="https://github.com/annickpairaudeau/clean-architecture" target="_blank"><img src="https://img.shields.io/badge/Clean%20Architecture-F97316?style=for-the-badge" alt="Clean Architecture" /></a>
+  <a href="https://designsystemsrepo.com/" target="_blank"><img src="https://img.shields.io/badge/Design%20Systems-7C3AED?style=for-the-badge" alt="Design Systems" /></a>
 </p>
-
----
-
-## ✨ Current focus
-
-- Scaling mobile platforms with **Flutter** and reusable components
-- Strengthening **accessibility** and engineering quality across teams
-- Improving developer experience through architecture, standards, and automation
-
----
-
-## 📌 Featured Projects
-
-### [`portfolio-nextjs`](https://github.com/pablostefan/portfolio-nextjs)
-Bilingual personal portfolio built with **Next.js** and **TypeScript**, designed to showcase experience, certifications, and projects with a premium UI.
-
-### [`regex_pattern_text_field`](https://github.com/pablostefan/regex_pattern_text_field)
-A Flutter package for real-time regex pattern recognition and styled text rendering inside input fields.
-
-### [`movie_app`](https://github.com/pablostefan/movie_app)
-A Flutter movie app built with **Clean Architecture**, offline caching strategies, and automated tests.
-
-### [`empiricus`](https://github.com/pablostefan/empiricus)
-A mobile application structured with scalable architecture, deep linking, and modular organization.
 
 ---
 
@@ -78,15 +54,6 @@ A mobile application structured with scalable architecture, deep linking, and mo
 - **App Development with Swift Certified User** — Certiport
 - **Desenvolvedor Mobile Multiplataforma** — XP Educação
 - **Arquiteto de Software** — XP Educação
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=pablostefan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pablostefan&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
 
 ---
 
