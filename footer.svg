@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" fill="none" role="img" aria-label="Pablo Stefan — pablostefan.com.br">
+  <defs>
+    <clipPath id="footClip">
+      <rect width="1200" height="96" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .waveA { animation: waveDriftA 9s ease-in-out infinite alternate; }
+    .waveB { animation: waveDriftB 13s ease-in-out infinite alternate; }
+    .spinTile { transform-box: fill-box; transform-origin: center; animation: slowSpin 14s linear infinite; }
+
+    @keyframes waveDriftA {
+      from { transform: translateX(-24px); }
+      to { transform: translateX(24px); }
+    }
+    @keyframes waveDriftB {
+      from { transform: translateX(28px); }
+      to { transform: translateX(-28px); }
+    }
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .waveA, .waveB, .spinTile { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="96" rx="14" fill="#0A0C10"/>
+    <path class="waveB" d="M-60 72 Q 260 32, 600 66 T 1260 58" stroke="#2A2F38" stroke-width="1.5" fill="none"/>
+    <path class="waveA" d="M-60 78 Q 300 44, 640 74 T 1260 68" stroke="#FF5A1F" stroke-opacity="0.45" stroke-width="1.5" fill="none"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="95" rx="13.5" stroke="#2A2F38"/>
+
+  <g transform="translate(454 38)">
+    <rect class="spinTile" x="0" y="2" width="10" height="10" rx="2.5" fill="#FF5A1F"/>
+    <text x="22" y="12" fill="#8A93A1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.6">PABLOSTEFAN.COM.BR · SÃO PAULO, BR</text>
+  </g>
+</svg>

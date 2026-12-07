@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" fill="none" role="img" aria-label="Pablo Stefan — Mobile Software Architect at XP Inc.">
+  <defs>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(970 150) rotate(90) scale(190 260)">
+      <stop stop-color="#FF5A1F" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FF5A1F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#2A2F38" opacity="0.65"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .glow { animation: glowPulse 6s ease-in-out infinite; }
+    .dot { animation: dotPulse 2.2s ease-in-out infinite; }
+    .orbit { transform-box: fill-box; transform-origin: center; animation: orbitSpin 36s linear infinite; }
+    .piece1 { animation: snapOne 5.6s cubic-bezier(.2, .7, .1, 1) infinite alternate; }
+    .piece2 { animation: snapTwo 6.4s cubic-bezier(.2, .7, .1, 1) infinite alternate; }
+    .piece3 { animation: snapThree 5.2s cubic-bezier(.2, .7, .1, 1) infinite alternate; }
+    .core { animation: coreGlow 5.6s ease-in-out infinite alternate; }
+
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes orbitSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes snapOne {
+      0%, 18% { transform: translate(34px, -24px) rotate(18deg); }
+      65%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+    }
+    @keyframes snapTwo {
+      0%, 22% { transform: translate(42px, 18px) rotate(-14deg); }
+      70%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+    }
+    @keyframes snapThree {
+      0%, 15% { transform: translate(-24px, 28px) rotate(-10deg); }
+      68%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+    }
+    @keyframes coreGlow {
+      0%, 30% { opacity: 0.55; }
+      75%, 100% { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .glow, .dot, .orbit, .piece1, .piece2, .piece3, .core { animation: none !important; }
+    }
+  </style>
+
+  <!-- Base card -->
+  <rect width="1200" height="300" rx="16" fill="#0A0C10"/>
+  <rect width="1200" height="300" rx="16" fill="url(#dots)"/>
+  <rect class="glow" width="1200" height="300" rx="16" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="15.5" stroke="#2A2F38"/>
+
+  <!-- Left column: identity -->
+  <rect x="64" y="64" width="26" height="2" fill="#FF5A1F"/>
+  <text x="102" y="69" fill="#8A93A1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="2.2">MOBILE SOFTWARE ARCHITECT · XP INC.</text>
+
+  <text x="64" y="144" fill="#ECEBE6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="300" letter-spacing="-2">
+    Pablo <tspan fill="#FF5A1F">Stefan</tspan>
+  </text>
+
+  <text x="64" y="186" fill="#8A93A1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400">
+    Turning scattered mobile pieces into cohesive systems.
+  </text>
+
+  <!-- Bottom status pill -->
+  <rect x="64" y="216" width="448" height="34" rx="17" fill="#11141B" stroke="#2A2F38"/>
+  <circle class="dot" cx="84" cy="233" r="4" fill="#FF5A1F"/>
+  <text x="98" y="237" fill="#ECEBE6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.4">SOMA DESIGN SYSTEM · 14 BRANDS · 4.7M+ CLIENTS</text>
+
+  <!-- Right column: animated Núcleo phone assembly -->
+  <circle class="orbit" cx="980" cy="150" r="118" stroke="#2A2F38" stroke-width="1" stroke-dasharray="4 8"/>
+
+  <g transform="translate(928 52)">
+    <!-- Phone frame -->
+    <rect x="0" y="0" width="104" height="196" rx="24" stroke="#ECEBE6" stroke-width="2.5" fill="#101319"/>
+    <rect x="36" y="12" width="32" height="6" rx="3" fill="#2A2F38"/>
+
+    <!-- Static base slots -->
+    <rect x="14" y="32" width="76" height="30" rx="6" fill="#1B1F27" stroke="#2A2F38"/>
+    <rect class="core" x="14" y="70" width="34" height="36" rx="6" fill="#FF5A1F"/>
+    <rect x="56" y="90" width="34" height="16" rx="4" fill="#1B1F27" stroke="#2A2F38"/>
+    <rect x="14" y="114" width="76" height="20" rx="5" fill="#1B1F27" stroke="#2A2F38"/>
+    <rect x="70" y="142" width="20" height="20" rx="5" fill="#1B1F27" stroke="#2A2F38"/>
+
+    <!-- Animated snapping pieces -->
+    <g class="piece1">
+      <rect x="56" y="70" width="34" height="14" rx="4" fill="#FF5A1F"/>
+    </g>
+    <g class="piece2">
+      <rect x="14" y="142" width="48" height="20" rx="5" fill="#2A2F38" stroke="#8A93A1" stroke-width="1"/>
+    </g>
+    <g class="piece3">
+      <rect x="14" y="170" width="76" height="10" rx="4" fill="#FF5A1F" opacity="0.85"/>
+    </g>
+  </g>
+</svg>
