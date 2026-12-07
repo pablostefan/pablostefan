@@ -1,70 +1,38 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:7C3AED&height=180&section=header&text=Pablo%20Stefan&fontColor=ffffff&fontSize=48&fontAlignY=38&animation=fadeIn" alt="header" />
+I am **Pablo Stefan**, a Mobile Software Architect at **XP Inc.** working on **SOMA**, the Flutter design system shared across 14 brands and 4.7M+ clients.
 
-<p align="center">
-  <strong>Software Architect @ XP Inc. | Flutter • Design Systems • Mobile Architecture</strong>
-</p>
+![Pablo Stefan — Mobile Software Architect at XP Inc., focused on Flutter, Design Systems, Accessibility, Motion and Developer Tooling](./banner.svg)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&pause=1000&center=true&vCenter=true&width=780&lines=Building+scalable+mobile+platforms;Flutter+%E2%80%A2+Design+Systems+%E2%80%A2+Architecture;Accessibility%2C+quality+and+developer+experience" alt="Typing intro" />
-</p>
+[Portfolio](https://pablostefan.com.br) · [LinkedIn](https://linkedin.com/in/pablosgpereira) · [Medium](https://medium.com/@pablo.stefan) · [Email](mailto:pablo.stefan.dev@gmail.com)
 
-<p align="center">
-  I build scalable mobile platforms, reusable systems, and high-quality developer experiences
-  with a strong focus on <strong>Flutter</strong>, <strong>architecture</strong>,
-  <strong>accessibility</strong>, and <strong>design systems</strong>.
-</p>
+## Start here
 
-<p align="center">
-  <a href="https://pablostefan.com.br" target="_blank"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/pablosgpereira" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:pablo.stefan.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://medium.com/@pablo.stefan" target="_blank"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
-</p>
+| Repository | What it is | Stack |
+|---|---|---|
+| **[morphix](https://github.com/pablostefan/morphix)** | Flutter design system monorepo + web catalog that publishes per-branch previews and side-by-side PR comparisons on GitHub Pages. | Flutter · Dart · GitHub Actions |
+| **[regex_pattern_text_field](https://github.com/pablostefan/regex_pattern_text_field)** | Published [`pub.dev`](https://pub.dev/packages/regex_pattern_text_field) package: a drop-in Flutter `TextField` with real-time regex highlighting and typed match callbacks. | Flutter · Dart |
+| **[claude-copilot-delegate](https://github.com/pablostefan/claude-copilot-delegate)** | Claude Code plugin that orchestrates tasks and delegates mechanical edits and test loops to GitHub Copilot CLI in isolated worktrees. | Shell · Python · Claude Code |
+| **[gta-vi-hud](https://github.com/pablostefan/gta-vi-hud)** | Animated Connect IQ watch face for Garmin vívoactive 6 (10 fps, 7 independent layers, 6 seasonal themes, reactive Stress Mode). | Monkey C · Garmin Connect IQ |
+| **[portfolio-nextjs](https://github.com/pablostefan/portfolio-nextjs)** | Personal portfolio (`pablostefan.com.br`) with a scroll-driven Three.js 3D phone assembly scene, bilingual PT/EN, and GitHub/Medium ISR. | Next.js 16 · TypeScript · Three.js |
 
----
+## What I focus on
 
-## 🚀 About me
+- **Design systems at scale**: component architecture, RFCs/ADRs, governance from creation to deprecation, and accessibility across 250+ Flutter components.
+- **Motion architecture**: shared animation primitives running across 650+ points in production apps.
+- **Developer tooling & visual verification**: automated PR preview catalogs, widget testing standards, and CI/CD pipelines.
+- **5+ years with Flutter & Dart**, plus TypeScript, Next.js, Firebase, REST/GraphQL, and native Android/iOS integrations.
 
-- 🏗️ Currently working as **Software Architect at XP Inc.**
-- 📱 `4+ years` building mobile products with **Flutter**
-- ♿ Strong focus on **accessibility**, **component governance**, and **design systems**
-- 🔄 Experience with **CI/CD**, **automated tests**, **Firebase**, **REST APIs**, and **GraphQL**
-- 🇧🇷 Based in Brazil
+## Notes
 
----
+- Most of my daily work happens in private repositories at XP Inc., so my public activity graph only reflects side projects and open-source tools.
+- Older challenge repositories (`empiricus`, `movie_app`, `tractian`, `parallax_effect`) are kept public for reference and are not actively maintained.
 
-## 🛠️ Tech Stack
+## Certifications
 
-<p align="center">
-  <a href="https://flutter.dev/" target="_blank"><img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /></a>
-  <a href="https://dart.dev/" target="_blank"><img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" /></a>
-  <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
-  <a href="https://firebase.google.com/" target="_blank"><img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" /></a>
-  <a href="https://graphql.org/" target="_blank"><img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" /></a>
-  <a href="https://restfulapi.net/" target="_blank"><img src="https://img.shields.io/badge/REST%20API-0F172A?style=for-the-badge" alt="REST API" /></a>
-  <a href="https://docs.github.com/en/actions" target="_blank"><img src="https://img.shields.io/badge/CI%2FCD-0A66C2?style=for-the-badge" alt="CI/CD" /></a>
-  <a href="https://designsystemsrepo.com/" target="_blank"><img src="https://img.shields.io/badge/Design%20Systems-7C3AED?style=for-the-badge" alt="Design Systems" /></a>
-</p>
+- **App Development with Swift — Certified User** (Certiport)
+- **Software Architect** & **Cross-Platform Mobile Developer** (XP Educação)
 
----
-
-## 🏆 Certifications
-
-- **App Development with Swift Certified User** — Certiport
-- **Desenvolvedor Mobile Multiplataforma** — XP Educação
-- **Arquiteto de Software** — XP Educação
-
----
-
-## 🤝 Let's connect
-
-If you want to talk about **Flutter**, **mobile architecture**, **design systems**, or new opportunities, feel free to reach out.
-
-<p>
-  <a href="https://pablostefan.com.br">Portfolio</a> •
-  <a href="https://linkedin.com/in/pablosgpereira">LinkedIn</a> •
-  <a href="mailto:pablo.stefan.dev@gmail.com">Email</a> •
-  <a href="https://medium.com/@pablo.stefan">Medium</a>
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:02569B&height=120&section=footer" />
+<!--
+Profile owner: @pablostefan
+Last reviewed: 2026-12-06
+Review triggers: role or company change, new flagship repo or pub.dev release, major portfolio update, conference talk.
+-->
