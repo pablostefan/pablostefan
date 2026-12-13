@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=19&pause=1100&color=FF5A1F&center=true&vCenter=true&width=760&lines=Loose+parts+become+product.;Flutter+%C2%B7+SOMA+Design+System+%C2%B7+Mobile+Architecture;Accessibility+(250%2B+components)+%C2%B7+Motion+(650%2B+points);Developer+tooling+%26+visual+PR+verification" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=19&pause=1100&color=FF5A1F&center=true&vCenter=true&width=760&lines=Loose+parts+become+product.;Flutter+%C2%B7+SOMA+Design+System+%C2%B7+Mobile+Architecture;Accessibility+%C2%B7+Motion+Architecture;Developer+tooling+%26+visual+PR+verification" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -15,17 +15,13 @@
   <a href="mailto:pablo.stefan.dev@gmail.com"><img src="https://img.shields.io/badge/Email-14171D?style=for-the-badge&logo=gmail&logoColor=FF5A1F" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <img src="./metrics.svg" width="100%" alt="Impact metrics: 4.7M+ clients, 250+ accessible components, 650+ animated touchpoints, 5+ years with Flutter and Dart" />
-</p>
-
 ---
 
 ## About me
 
-- **Software Architect at XP Inc.**, working on **SOMA** — the Flutter design system shared across **14 brands** and **4.7M+ clients**.
+- **Software Architect at XP Inc.**, working on **SOMA** — a Flutter design system.
 - **5+ years** building mobile products with **Flutter & Dart**, plus **TypeScript**, **Next.js**, **Firebase**, **REST APIs**, and **GraphQL**.
-- Focused on **WCAG accessibility** (`250+` components), **component governance** (RFCs/ADRs), and **motion architecture** (`650+` points in production).
+- Focused on **WCAG accessibility**, **component governance** (RFCs/ADRs), and **motion architecture**.
 - Passionate about **developer tooling**, automated **widget testing**, **CI/CD**, and visual PR verification.
 - Based in **São Paulo, Brazil**. Most of my daily work lives in private repositories at XP Inc.
 
