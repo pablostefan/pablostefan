@@ -73,7 +73,7 @@
   <!-- Bottom status pill -->
   <rect x="64" y="216" width="448" height="34" rx="17" fill="#11141B" stroke="#2A2F38"/>
   <circle class="dot" cx="84" cy="233" r="4" fill="#FF5A1F"/>
-  <text x="98" y="237" fill="#ECEBE6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.4">SOMA DESIGN SYSTEM · 14 BRANDS · 4.7M+ CLIENTS</text>
+  <text x="98" y="237" fill="#ECEBE6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.4">FLUTTER · DESIGN SYSTEMS · MOBILE ARCHITECTURE</text>
 
   <!-- Right column: animated Núcleo phone assembly -->
   <circle class="orbit" cx="980" cy="150" r="118" stroke="#2A2F38" stroke-width="1" stroke-dasharray="4 8"/>
