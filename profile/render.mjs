@@ -35,6 +35,7 @@ const write = async (name, build, opts = {}) => {
 await write('header', (t) => cards.header(t, cfg, art));
 await write('about', (t) => cards.about(t, cfg));
 await write('stack', (t) => cards.stack(t, cfg));
+await write('morphix', (t) => cards.morphix(t));
 await write('stats', (t) => cards.stats(t, data, sample), { sample });
 await write('languages', (t) => cards.languages(t, data, cfg), { sample });
 await write('streak', (t) => cards.streak(t, data), { sample });
@@ -68,6 +69,10 @@ ${pic('about', 'About, as a git log: ' + cfg.about.map((a) => `${a.message} (${a
 
 <p align="center">
 ${pic('stack', 'Stack: ' + cfg.stack.map((x) => x.name).join(', '), '100%')}
+</p>
+
+<p align="center">
+${pic('morphix', 'Morphix, my visual diff tool: a component on main, on a branch, and the squares that changed', '100%', 'https://pablostefan.com.br/morphix/en')}
 </p>
 
 <p align="center">

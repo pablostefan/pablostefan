@@ -17,8 +17,8 @@
     { "message": "git init: first Flutter job, Krykto", "when": "2022" }
   ],
   "stack": [
-    { "name": "Flutter", "icon": "flutter" },
-    { "name": "Dart", "icon": "dart" },
+    { "name": "Flutter", "daily": true, "icon": "flutter" },
+    { "name": "Dart", "daily": true, "icon": "dart" },
     { "name": "Swift", "icon": "swift" },
     { "name": "Kotlin", "icon": "kotlin" },
     { "name": "TypeScript", "icon": "typescript" },
@@ -27,10 +27,10 @@
     { "name": "Three.js", "icon": "threedotjs" },
     { "name": "Firebase", "icon": "firebase" },
     { "name": "GraphQL", "icon": "graphql" },
-    { "name": "Actions", "icon": "githubactions" },
-    { "name": "Figma", "icon": "figma" },
-    { "name": "Xcode", "icon": "xcode" },
-    { "name": "Android", "icon": "android" },
+    { "name": "Actions", "daily": true, "icon": "githubactions" },
+    { "name": "Figma", "daily": true, "icon": "figma" },
+    { "name": "Xcode", "daily": true, "icon": "xcode" },
+    { "name": "Android", "daily": true, "icon": "android" },
     { "name": "Datadog", "icon": "datadog" },
     { "name": "Node.js", "icon": "nodedotjs" }
   ],

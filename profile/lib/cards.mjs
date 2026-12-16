@@ -22,21 +22,31 @@ export function header(theme, cfg, art) {
   const t = theme;
   const out = [];
 
-  // Art: a 40x40 grid of squares, 9px pitch.
+  // Art: a 40x40 grid of squares, 9px pitch. Screen parts fly in and snap.
   const fx = 30, fy = 30, fp = 9, fs = 7.6;
   const N = art.size;
+  const groups = art.parts.map(() => []);
   for (let y = 0; y < N; y++) {
     for (let x = 0; x < N; x++) {
-      const key = art.cells[y][x];
+      const cell = art.cells[y][x];
       const px = fx + x * fp, py = fy + y * fp;
-      if (!key) {
+      if (!cell || cell.part != null) {
         out.push(`<rect x="${px}" y="${py}" width="${fs}" height="${fs}" rx="1.6" fill="${t.empty}"/>`);
+      }
+      if (!cell) continue;
+      if (cell.part != null) {
+        groups[cell.part].push(`<rect x="${px}" y="${py}" width="${fs}" height="${fs}" rx="1.6" fill="${t.art[cell.k]}"/>`);
       } else {
-        const d = c.delay(0.15 + (y * 1.4 + Math.abs(x - 19.5)) * 0.028);
-        out.push(`<rect class="${anim('pop', d)}" x="${px}" y="${py}" width="${fs}" height="${fs}" rx="1.6" fill="${t.art[key]}"/>`);
+        const d = c.delay(0.15 + (y * 1.4 + Math.abs(x - 19.5)) * 0.022);
+        out.push(`<rect class="${anim('pop', d)}" x="${px}" y="${py}" width="${fs}" height="${fs}" rx="1.6" fill="${t.art[cell.k]}"/>`);
       }
     }
   }
+  art.parts.forEach((p, i) => {
+    const off = `translate(${p.dx}px,${p.dy}px) rotate(${p.rot}deg)`;
+    c.css.push(`@keyframes fly${i}{0%{opacity:0;transform:${off} scale(.5)}5%{opacity:1;transform:${off}}14%{transform:${off}}24%{transform:none}84%{opacity:1;transform:none}90%,100%{opacity:0;transform:none}}.fly${i}{animation-name:fly${i}}`);
+    out.push(`<g class="${anim('fly' + i, c.delay(1.2 + i * 0.35))}">${groups[i].join('')}</g>`);
+  });
 
   // Name on a contribution graph.
   const gx = 436, gy = 62, gp = 16, gs = 13, cols = 49, rows = 9;
@@ -118,6 +128,7 @@ export function stack(theme, cfg) {
   const top = 60;
   const c = new Card(1280, top + rowsN * (size + gap) + 16, theme, { title: 'cat stack.lock', period: 12 });
   const t = theme;
+  c.add(`<rect x="1164" y="25" width="7" height="7" rx="1.4" fill="${t.accent}"/>`, c.text(1250, 32.5, 'EVERY DAY', { size: 11, fill: t.muted, anchor: 'end', ls: 1 }));
   c.css.push(KF.flip, '.flip{animation-name:flip}');
   const x0 = (1280 - (per * size + (per - 1) * gap)) / 2;
   const out = [];
@@ -127,9 +138,9 @@ export function stack(theme, cfg) {
     const d = c.delay(0.2 + i * 0.12);
     out.push(`<g class="${anim('flip', d)}">`);
     out.push(`<rect x="${x}" y="${y}" width="${size}" height="${size}" rx="10" fill="${t.tile}" stroke="${t.border}"/>`);
-    out.push(`<rect x="${x + 12}" y="${y + 12}" width="6" height="6" rx="1.2" fill="${t.accent}"/>`);
-    out.push(iconAt(s.icon, x + size / 2 - 22, y + 32, 44, t.ink, c));
-    out.push(c.text(x + size / 2, y + size - 22, s.name, { size: 13, fill: t.muted, anchor: 'middle', ls: 0.4 }));
+    if (s.daily) out.push(`<rect x="${x + 12}" y="${y + 12}" width="6" height="6" rx="1.2" fill="${t.accent}"/>`);
+    out.push(iconAt(s.icon, x + size / 2 - 22, y + 32, 44, s.daily ? t.accent : t.ink, c));
+    out.push(c.text(x + size / 2, y + size - 22, s.name, { size: 13, fill: s.daily ? t.ink : t.muted, anchor: 'middle', ls: 0.4 }));
     out.push('</g>');
   });
   return c.add(...out);
@@ -382,6 +393,68 @@ export function footer(theme) {
   out.push(`<g class="${anim('fade', c.delay(1.8 + n * 0.045))}">`);
   out.push(c.text(30, 124, 'Everything up-to-date', { size: 15, fill: t.accent }));
   out.push(c.text(1250, 124, 'pablostefan.com.br', { size: 12, fill: t.muted, anchor: 'end', ls: 0.6 }));
+  out.push('</g>');
+  return c.add(...out);
+}
+
+/* ───────────────────────── Morphix: visual diff ───────────────────────── */
+// A component drawn in squares on main and on a branch, and the squares that
+// changed: what Morphix shows in review before a merge.
+export function morphix(theme) {
+  const W = 22, H = 13;
+  const draw = (variant) => {
+    const g = Array.from({ length: H }, () => Array(W).fill('tile'));
+    const rect = (x0, y0, x1, y1, k) => { for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) g[y][x] = k; };
+    rect(1, 1, 3, 3, 'accent'); // avatar
+    rect(5, 1, 16, 1, 'ui2'); // title
+    rect(5, 3, variant ? 14 : 11, 3, 'ui1'); // subtitle
+    rect(1, 6, 20, 6, 'ui1'); // divider
+    const bw = variant ? 11 : 9;
+    rect(1, 8, bw, 11, 'accent'); // button
+    rect(3, 9, bw - 2, 10, 'glow'); // label
+    if (variant) for (const [x, y] of [[1, 8], [bw, 8], [1, 11], [bw, 11]]) g[y][x] = 'tile'; // rounded corners
+    rect(14, 9, 20, 10, variant ? 'accentDim' : 'ui2'); // switch track
+    rect(variant ? 19 : 14, 8, variant ? 20 : 15, 11, variant ? 'accent' : 'ui1'); // knob
+    return g;
+  };
+  const a = draw(false), b = draw(true);
+  const changed = [];
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (a[y][x] !== b[y][x]) changed.push([x, y]);
+  const pct = ((changed.length / (W * H)) * 100).toFixed(1);
+
+  const c = new Card(1280, 340, theme, { title: 'morphix diff main..feat/button-radius', period: 12 });
+  const t = theme;
+  const pal = { ...t.art, tile: t.tile };
+  c.css.push(KF.pop, KF.fade,
+    '@keyframes lit{0%{opacity:0;transform:scale(.3)}3%{opacity:1;transform:scale(1.35)}6%{transform:scale(1)}84%{opacity:1;transform:scale(1)}90%,100%{opacity:0}}',
+    `@keyframes scan{0%,36%{opacity:0;transform:translateY(0)}38%{opacity:1}52%{opacity:1;transform:translateY(${H * 14}px)}54%,100%{opacity:0;transform:translateY(${H * 14}px)}}`,
+    '.pop{animation-name:pop}.fade{animation-name:fade}.lit{animation-name:lit}.scan{animation-name:scan;animation-timing-function:linear;transform-box:view-box}');
+  const p = 14, s = 11.6, py = 96;
+  const xs = [40, 486, 932];
+  const out = [];
+  const labels = ['MAIN', 'FEAT/BUTTON-RADIUS', `DIFF · ${changed.length} SQUARES`];
+  labels.forEach((l, i) => out.push(c.text(xs[i], py - 14, l, { size: 11, fill: i === 2 ? t.accent : t.muted, ls: 1 })));
+  [a, b].forEach((grid, i) => {
+    grid.forEach((row, y) => row.forEach((k, x) => {
+      const d = c.delay(0.2 + i * 1.1 + (x + y) * 0.025);
+      out.push(`<rect class="${anim('pop', d)}" x="${xs[i] + x * p}" y="${py + y * p}" width="${s}" height="${s}" rx="2" fill="${pal[k]}"/>`);
+    }));
+  });
+  // Diff panel: the unchanged component as a faint ghost, changes lit.
+  b.forEach((row, y) => row.forEach((k, x) => {
+    out.push(`<rect x="${xs[2] + x * p}" y="${py + y * p}" width="${s}" height="${s}" rx="2" fill="${pal[k]}" opacity=".16"/>`);
+  }));
+  changed.forEach(([x, y], i) => {
+    out.push(`<rect class="${anim('lit', c.delay(4.6 + y * 0.12 + i * 0.01))}" x="${xs[2] + x * p}" y="${py + y * p}" width="${s}" height="${s}" rx="2" fill="${t.accent}"/>`);
+  });
+  out.push(`<rect class="a scan ${c.delay(0)}" style="opacity:0" x="${xs[2] - 6}" y="${py - 2}" width="${W * p + 10}" height="2" fill="${t.accent}"/>`);
+  // Arrows between panels.
+  [xs[0] + W * p + 34, xs[1] + W * p + 34].forEach((x, i) => {
+    for (let k = 0; k < 5; k++) out.push(`<rect class="${anim('pop', c.delay(1 + i * 1.6 + k * 0.08))}" x="${x + k * 14}" y="${py + 6 * p}" width="8" height="8" rx="1.6" fill="${t.levels[1 + Math.min(3, k)]}"/>`);
+  });
+  out.push(`<g class="${anim('fade', c.delay(5.4))}">`);
+  out.push(c.text(40, 312, 'Visual review before merge: engineering, design and product look at the same diff.', { font: 'sans', size: 16, fill: t.muted }));
+  out.push(c.text(1250, 312, `${pct}% of the component changed`, { size: 12.5, fill: t.accent, anchor: 'end' }));
   out.push('</g>');
   return c.add(...out);
 }
