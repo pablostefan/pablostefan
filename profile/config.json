@@ -1,0 +1,51 @@
+{
+  "$comment": "Única fonte de conteúdo dos cards. Edite aqui e dê push: o GitHub Action redesenha tudo. Números vêm do GitHub (profile/fetch.mjs), nunca daqui.",
+  "username": "pablostefan",
+  "headerName": "PABLO",
+  "fullName": "Pablo Stefan",
+  "role": "Software Architect · Mobile / Flutter",
+  "company": "XP Inc.",
+  "location": "São Paulo, Brazil",
+  "tagline": "Loose parts become product.",
+  "about": [
+    { "message": "architect SOMA, the Flutter design system at XP Inc.", "when": "now" },
+    { "message": "build Morphix: visual diffs of components before merge", "when": "2026" },
+    { "message": "own accessibility and motion architecture in SOMA", "when": "2025" },
+    { "message": "lead features on the Caju app at nav9", "when": "2025" },
+    { "message": "ship offline-first, white-label apps at Fiibo", "when": "2024" },
+    { "message": "lead a team of three Flutter devs at Krykto", "when": "2023" },
+    { "message": "git init: first Flutter job, Krykto", "when": "2022" }
+  ],
+  "stack": [
+    { "name": "Flutter", "daily": true, "icon": "flutter" },
+    { "name": "Dart", "daily": true, "icon": "dart" },
+    { "name": "Swift", "icon": "swift" },
+    { "name": "Kotlin", "icon": "kotlin" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "Three.js", "icon": "threedotjs" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "GraphQL", "icon": "graphql" },
+    { "name": "Actions", "daily": true, "icon": "githubactions" },
+    { "name": "Figma", "daily": true, "icon": "figma" },
+    { "name": "Xcode", "daily": true, "icon": "xcode" },
+    { "name": "Android", "daily": true, "icon": "android" },
+    { "name": "Datadog", "icon": "datadog" },
+    { "name": "Node.js", "icon": "nodedotjs" }
+  ],
+  "projects": [
+    { "name": "morphix", "url": "https://pablostefan.com.br/morphix/en", "description": "Flutter design system with a web catalog that publishes a preview per branch and compares components side by side before merge.", "language": "Dart", "tags": ["design-system", "visual-diff", "flutter"] },
+    { "name": "regex_pattern_text_field", "url": "https://github.com/pablostefan/regex_pattern_text_field", "description": "pub.dev package: a TextField that highlights regex matches as people type, for mentions, hashtags and links.", "language": "Dart", "tags": ["pub.dev", "flutter", "package"] },
+    { "name": "claude-copilot-delegate", "url": "https://github.com/pablostefan/claude-copilot-delegate", "description": "Claude Code plugin that plans and reviews, delegating code writing to the GitHub Copilot CLI to spend fewer tokens.", "language": "Shell", "tags": ["claude-code", "ai-agents", "cli"] },
+    { "name": "tractian", "url": "https://github.com/pablostefan/tractian", "description": "TRACTIAN challenge in Flutter: an industrial asset tree with filters, built with Clean Architecture and tests.", "language": "Dart", "tags": ["clean-architecture", "flutter", "tests"] }
+  ],
+  "links": [
+    { "name": "Portfolio", "url": "https://pablostefan.com.br", "icon": "vercel", "label": "pablostefan.com.br" },
+    { "name": "LinkedIn", "url": "https://linkedin.com/in/pablosgpereira", "icon": "linkedin", "label": "in/pablosgpereira" },
+    { "name": "Medium", "url": "https://medium.com/@pablo.stefan", "icon": "medium", "label": "@pablo.stefan" },
+    { "name": "Email", "url": "mailto:pablo.stefan.dev@gmail.com", "icon": "gmail", "label": "say hello" }
+  ],
+  "excludeRepos": ["albion-craft-ranker"],
+  "languageColors": {}
+}
