@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/stats.svg"><img src="./profile/cards/light/stats.svg" width="49%" alt="GitHub stats: 596 commits, 178 pull requests, 1 issues, 11 stars, 19 public repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/stats.svg"><img src="./profile/cards/light/stats.svg" width="49%" alt="GitHub stats: 605 commits, 191 pull requests, 1 issues, 11 stars, 19 public repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/languages.svg"><img src="./profile/cards/light/languages.svg" width="49%" alt="Languages across my public repositories"></picture>
 </p>
 
